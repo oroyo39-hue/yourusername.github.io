@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gateways Institute of Science and Technology</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(to right, #0a7f2e, #2ecc71);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* MAIN CONTAINER */
+        .main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* ICON GRID */
+        .icon-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .icon-grid a {
+            text-decoration: none;
+            color: #333;
+            text-align: center;
+            width: 150px;
+        }
+
+        .icon-grid img {
+            width: 120px;
+            height: auto;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .icon-grid img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .icon-grid span {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        Gateways Institute of Science and Technology
+    </div>
+
+    <!-- CONTENT -->
+    <div class="main">
+        <h2>Courses Offered</h2>
+
+        <div class="icon-grid">
+
+            <!-- SENIOR HIGH -->
+            <a href="ict.html">
+                <img src="icons/ict.png" alt="ICT">
+                <span>ICT</span>
+            </a>
+
+            <a href="humss.html">
+                <img src="icons/humss.png" alt="HUMSS">
+                <span>HUMSS</span>
+            </a>
+
+            <a href="abm.html">
+                <img src="icons/abm.png" alt="ABM">
+                <span>ABM</span>
+            </a>
+
+            <!-- 2 YEAR COURSES -->
+            <a href="it.html">
+                <img src="icons/it.png" alt="IT">
+                <span>Information Technology</span>
+            </a>
+
+            <a href="hospitality.html">
+                <img src="icons/hospitality.png" alt="Hospitality">
+                <span>Hospitality Management</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 Gateways Institute of Science and Technology
+    </div>
+
+</body>
+</html>
